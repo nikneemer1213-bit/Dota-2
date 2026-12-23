@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Основні механіки та ігрові предмети - Dota 2</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container header-content">
+            <a href="index.html" class="logo">DOTA<span>2</span></a>
+            <nav>
+                <ul>
+                    <li><a href="history.html">Історія створення гри</a></li>
+                    <li><a href="mechanics.html" class="active">Основні ігрові механіки та предмети</a></li>
+                    <li><a href="heroes.html">Герої</a></li>
+                    <li><a href="esports.html">Кіберспорт</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="page-header">
+            <h1>Основні механіки та ігрові предмети Dota 2: як працює гра зсередини</h1>
+            <p>
+                Dota 2 - це не просто гра, де потрібно вибрати героя, прокачати його та перемогти суперників. За кожним матчем стоїть складна система економіки, тактики, командної взаємодії та прийняття рішень. Навіть за однакового вибору героїв два матчі практично ніколи не проходять однаково: один невдалий бій, неправильно куплений предмет або вдале рішення суперника можуть повністю змінити ситуацію.
+            </p>
+            <nav class="subnav" aria-label="Зміст сторінки">
+                <a href="#map">1. Мета та карта</a>
+                <a href="#stats">2. Герої та здібності</a>
+                <a href="#economy">3. Економіка</a>
+                <a href="#roles">4. 5 ролей</a>
+                <a href="#items">5. Предмети</a>
+                <a href="#aghanim">6. Аганім</a>
+                <a href="#neutral">7. Нейтральні</a>
+                <a href="#roshan">8. Roshan</a>
+                <a href="#vision">9. Огляд і варди</a>
+                <a href="#counter-items">10. Контр-збірки</a>
+                <a href="#extra">11. Інші механіки</a>
+                <a href="#phases">12. Етапи матчу</a>
+            </nav>
+        </div>
+
+        <section id="map" class="content-section">
+            <h2>1. Основна мета гри та будова карти</h2>
+            <p>
+                У Dota 2 грають дві команди по п'ять людей: <strong>Radiant</strong> (сторона світла, зазвичай зелена на мінікарті) та <strong>Dire</strong> (темна сторона, зазвичай червона). Головна мета - знищити центральну споруду противника, яка називається <strong>Ancient</strong>.
+            </p>
+
+            <div class="grid-cards">
+                <article class="card">
+                    <h3>Три основні лінії</h3>
+                    <ul>
+                        <li><strong>Top (верхня):</strong> одна з бічних доріг; для Dire зазвичай безпечна, для Radiant - складна.</li>
+                        <li><strong>Mid (центральна):</strong> найкоротший шлях між базами, де часто грає один герой від команди та задається темп гри.</li>
+                        <li><strong>Bottom (нижня):</strong> інша бічна дорога; для Radiant зазвичай безпечна, для Dire - складна.</li>
+                    </ul>
+                </article>
+                <article class="card">
+                    <h3>Що знаходиться між лініями (Jungle)</h3>
+                    <ul>
+                        <li><strong>Neutral Creeps:</strong> нейтральні істоти в лісах за золото та досвід.</li>
+                        <li><strong>Руни:</strong> тимчасові бонуси на ключових точках карти.</li>
+                        <li><strong>Roshan:</strong> могутній нейтральний бос.</li>
+                        <li><strong>Магазини та варди:</strong> закупівля предметів і контроль огляду.</li>
+                    </ul>
+                </article>
+            </div>
+            <p>
+                Гравці не обмежені трьома дорогами: вони постійно переміщуються між лініями, лісами та об'єктами, щоб отримати перевагу.
+            </p>
+        </section>
+
+        <section id="stats" class="content-section">
+            <h2>2. Герої, здібності та характеристики</h2>
+            <p>
+                Кожен гравець обирає одного героя з власною історією, характеристиками та набором здібностей - від завдавання шкоди й лікування до контролю та витривалості.
+            </p>
+
+            <h3>Основні характеристики</h3>
+            <div class="grid-cards">
+                <article class="card attr-str">
+                    <h3>Сила (Strength)</h3>
+                    <p>Збільшує запас здоров'я та його відновлення. <em>Приклад: Axe, Pudge, Centaur Warrunner.</em></p>
+                </article>
+                <article class="card attr-agi">
+                    <h3>Спритність (Agility)</h3>
+                    <p>Збільшує швидкість атаки та броню. <em>Приклад: Phantom Assassin, Juggernaut, Drow Ranger.</em></p>
+                </article>
+                <article class="card attr-int">
+                    <h3>Інтелект (Intelligence)</h3>
+                    <p>Збільшує запас мани та швидкість її відновлення. <em>Приклад: Crystal Maiden, Lina, Lion.</em></p>
+                </article>
+                <article class="card attr-uni">
+                    <h3>Універсальні (Universal)</h3>
+                    <p>Отримують бонус до шкоди від усіх трьох характеристик одночасно.</p>
+                </article>
+            </div>
+
+            <h3>Здібності героїв та їхні параметри</h3>
+            <p>
+                Більшість героїв мають три звичайні навички та одну ультимативну (<strong>Ultimate</strong>). Наприклад, <em>Ravage</em> у Tidehunter оглушує ворогів у великій області й може перевернути командний бій.
+            </p>
+            <ul class="styled-list">
+                <li><strong>Mana Cost:</strong> кількість мани для використання.</li>
+                <li><strong>Cooldown:</strong> час відновлення здібності.</li>
+                <li><strong>Range:</strong> дальність застосування.</li>
+                <li><strong>Cast Point:</strong> час підготовки перед виконанням.</li>
+            </ul>
+        </section>
+
+        <section id="economy" class="content-section">
+            <h2>3. Економіка: золото, досвід та прокачування</h2>
+            <div class="grid-cards">
+                <article class="card">
+                    <h3>Gold (Золото)</h3>
+                    <p>Валюта для придбання предметів та викупу після смерті. Джерела: ворожі кріпи, нейтрали в лісі, вбивства героїв, руйнування споруд і пасивний приріст.</p>
+                </article>
+                <article class="card">
+                    <h3>Experience (Досвід)</h3>
+                    <p>Підвищує рівень героя та дозволяє покращувати здібності.</p>
+                </article>
+            </div>
+            <p>
+                <strong>Last Hit</strong> - фінальний удар по ворожому кріпу для отримання золота; <strong>Deny</strong> - добивання власних кріпів за певних умов, щоб позбавити суперника частини ресурсів і контролювати лінію. Перевага за ресурсами називається <strong>Farm Advantage</strong>.
+            </p>
+        </section>
+
+        <section id="roles" class="content-section">
+            <h2>4. П'ять основних ролей у команді</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Позиція</th>
+                        <th>Назва</th>
+                        <th>Основне завдання</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Pos 1</td>
+                        <td>Carry</td>
+                        <td>Фармити та ставати головним джерелом шкоди</td>
+                    </tr>
+                    <tr>
+                        <td>Pos 2</td>
+                        <td>Midlaner</td>
+                        <td>Отримувати рівні й контролювати темп гри</td>
+                    </tr>
+                    <tr>
+                        <td>Pos 3</td>
+                        <td>Offlaner</td>
+                        <td>Створювати тиск і починати командні бої</td>
+                    </tr>
+                    <tr>
+                        <td>Pos 4</td>
+                        <td>Soft Support</td>
+                        <td>Допомагати команді, атакувати лінії, створювати можливості</td>
+                    </tr>
+                    <tr>
+                        <td>Pos 5</td>
+                        <td>Hard Support</td>
+                        <td>Захищати союзників, забезпечувати огляд карти</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p class="note-box">
+                П'ята позиція не означає найслабшого гравця: правильно зіграний Support здатен врятувати команду навіть без дорогих артефактів.
+            </p>
+        </section>
+
+        <section id="items" class="content-section">
+            <h2>5. Ігрові предмети - основні групи</h2>
+            <p>
+                Предмети дозволяють змінювати стиль гри персонажа, компенсувати слабкі сторони та адаптуватися до ходу матчу.
+            </p>
+            <div class="grid-cards">
+                <article class="card">
+                    <h3>5.1. Відновлення здоров'я та мани</h3>
+                    <ul>
+                        <li><strong>Tango:</strong> поїдання дерев для поступового лікування.</li>
+                        <li><strong>Healing Salve:</strong> сильне відновлення здоров'я (переривається шкодою від героїв).</li>
+                        <li><strong>Clarity:</strong> відновлення мани.</li>
+                        <li><strong>Bottle:</strong> зберігання зарядів рун і відновлення на центральній лінії.</li>
+                    </ul>
+                </article>
+                <article class="card">
+                    <h3>5.2. Швидкість та мобільність</h3>
+                    <ul>
+                        <li><strong>Boots of Speed:</strong> базова швидкість пересування.</li>
+                        <li><strong>Blink Dagger:</strong> миттєвий стрибок для ініціації або втечі.</li>
+                        <li><strong>Force Staff:</strong> поштовх цілі у напрямку погляду.</li>
+                    </ul>
+                </article>
+                <article class="card">
+                    <h3>5.3. Збільшення шкоди</h3>
+                    <ul>
+                        <li><strong>Desolator:</strong> зменшує броню ворога після атак.</li>
+                        <li><strong>Daedalus:</strong> шанс критичного удару.</li>
+                        <li><strong>Divine Rapier:</strong> величезна шкода, але випадає після смерті власника.</li>
+                    </ul>
+                </article>
+                <article class="card">
+                    <h3>5.4. Захисні предмети</h3>
+                    <ul>
+                        <li><strong>Black King Bar (BKB):</strong> захист від багатьох здібностей і негативних ефектів.</li>
+                        <li><strong>Heart of Tarrasque:</strong> значний запас здоров'я та регенерація.</li>
+                        <li><strong>Blade Mail:</strong> повертає частину отриманої шкоди джерелу.</li>
+                    </ul>
+                </article>
+                <article class="card">
+                    <h3>5.5. Підтримка команди</h3>
+                    <ul>
+                        <li><strong>Glimmer Cape:</strong> невидимість і магічний захист для себе чи союзника.</li>
+                        <li><strong>Mekansm:</strong> лікування союзників поблизу в бою.</li>
+                        <li><strong>Pipe of Insight:</strong> командний захист від магічної шкоди.</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <section id="aghanim" class="content-section">
+            <h2>6. Особливі предмети - Aghanim's Scepter та Aghanim's Shard</h2>
+            <p>
+                <strong>Aghanim's Scepter</strong> покращує, відкриває або змінює здібності героя; <strong>Aghanim's Shard</strong> дає доступніше унікальне покращення. Для різних персонажів ефекти можуть бути кардинально різними - від нового способу атаки до додаткового контролю чи захисту.
+            </p>
+        </section>
+
+        <section id="neutral" class="content-section">
+            <h2>7. Нейтральні предмети</h2>
+            <p>
+                <strong>Neutral Items</strong> випадають під час гри в лісі за рівнями (Tier) і не потребують звичайного золота. Вони додають характеристики, швидкість, регенерацію або особливі ефекти, змушуючи гравців адаптуватися.
+            </p>
+        </section>
+
+        <section id="roshan" class="content-section">
+            <h2>8. Roshan та Aegis of the Immortal</h2>
+            <p>
+                Для знищення <strong>Roshan</strong> часто збирається вся команда. Його головна нагорода - <strong>Aegis of the Immortal</strong>, яка дає власнику одне воскресіння після смерті без витрат на викуп, роблячи контроль над босом вирішальним елементом стратегії.
+            </p>
+        </section>
+
+        <section id="vision" class="content-section">
+            <h2>9. Огляд карти, невидимість та варди</h2>
+            <p>
+                <strong>Vision</strong> обмежується туманом війни (<strong>Fog of War</strong>). <strong>Observer Ward</strong> дає огляд території, а <strong>Sentry Ward</strong> виявляє невидимих героїв (наприклад, Riki) та ворожі варди. Інформація в бою часто цінніша за золото.
+            </p>
+        </section>
+
+        <section id="counter-items" class="content-section">
+            <h2>10. Чому предмети потрібно підбирати під конкретну гру?</h2>
+            <div class="grid-cards">
+                <article class="card">
+                    <h3>Ситуація №1: багато магії та оглушень</h3>
+                    <p><strong>Black King Bar (BKB)</strong> - допомагає пережити контроль і продовжити атаку.</p>
+                </article>
+                <article class="card">
+                    <h3>Ситуація №2: фокус на Carry</h3>
+                    <p><strong>Glimmer Cape</strong> - тимчасова невидимість і порятунок союзника.</p>
+                </article>
+                <article class="card">
+                    <h3>Ситуація №3: потрібна раптова ініціація</h3>
+                    <p><strong>Blink Dagger</strong> - миттєве скорочення дистанції для входу в бій.</p>
+                </article>
+                <article class="card">
+                    <h3>Ситуація №4: сильне лікування ворогів</h3>
+                    <p><strong>Spirit Vessel</strong> - зменшує відновлення здоров'я витривалих цілей.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="extra" class="content-section">
+            <h2>11. Ще декілька цікавих ігрових механік</h2>
+            <ul class="styled-list">
+                <li><strong>Buyback:</strong> миттєвий викуп після смерті за золото, критичний у фіналі матчу.</li>
+                <li><strong>Courier:</strong> персональний кур'єр для доставки предметів на лінію, до речі раніше кур'єр був один на всю команду.</li>
+                <li><strong>Talents:</strong> вибір бонусів до характеристик або здібностей під час прокачування.</li>
+                <li><strong>Barracks:</strong> руйнування казарм підсилює союзних кріпів на відповідній лінії.</li>
+            </ul>
+        </section>
+
+        <section id="phases" class="content-section">
+            <h2>12. Загальна схема ігрового процесу</h2>
+            <ul class="timeline">
+                <li><strong>Early Game:</strong> лінії, перше золото, рівні та базові предмети.</li>
+                <li><strong>Mid Game:</strong> переміщення картою, засідки, вежі, Roshan і дорожчі артефакти.</li>
+                <li><strong>Late Game:</strong> високі рівні, ключові командні бої, де одна помилка коштує бази.</li>
+                <li><strong>Перемога:</strong> знищення ворожого Ancient.</li>
+            </ul>
+
+            <div class="callout">
+                <h3>Висновок</h3>
+                <p>
+                    Dota 2 поєднує економіку, ролі, контроль огляду та гнучку систему предметів, які змінюють поведінку героя. Саме через це гра має високий поріг входження і потребує постійної адаптації.
+                </p>
+                <p class="note-box">
+                    Примітка: характеристики, ціни та ефекти предметів можуть змінюватися в оновленнях Valve; тут описано їхні основні функції. Для довідки корисні Liquipedia та офіційний каталог предметів Dota 2.
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p><a href="index.html" class="card-link">← На головну</a></p>
+        </div>
+    </footer>
+</body>
+</html>

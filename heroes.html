@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Герої - Dota 2</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container header-content">
+            <a href="index.html" class="logo">DOTA<span>2</span></a>
+            <nav>
+                <ul>
+                    <li><a href="history.html">Історія створення гри</a></li>
+                    <li><a href="mechanics.html">Основні ігрові механіки та предмети</a></li>
+                    <li><a href="heroes.html" class="active">Герої</a></li>
+                    <li><a href="esports.html">Кіберспорт</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="page-header">
+            <h1>Герої Dota 2</h1>
+            <p>Понад 120 персонажів поділяються на чотири основні атрибути, виконують різні ролі в команді та поєднують здібності з предметами.</p>
+            <nav class="subnav" aria-label="Зміст сторінки">
+                <a href="#attributes">1. Атрибути</a>
+                <a href="#roles">2. Ролі героїв</a>
+                <a href="#slardar-intro">3. Приклад: Slardar</a>
+                <a href="#slardar-skills">4. Здібності</a>
+                <a href="#slardar-combo">5. Комбінація</a>
+                <a href="#slardar-items">6. Предмети</a>
+                <a href="#slardar-pros-cons">7. Плюси та мінуси</a>
+                <a href="#slardar-mechanics">8. Механіки на прикладі</a>
+            </nav>
+        </div>
+
+        <section id="attributes" class="content-section">
+            <h2>1. Основні атрибути</h2>
+            <div class="grid-cards">
+                <article class="card attr-str">
+                    <h3>Сила (Strength)</h3>
+                    <p>Високий запас здоров'я та стійкість. Часто виступають ініціаторами або фронлейнерами.</p>
+                    <p><em>Приклади: Axe, Pudge, Sven, Slardar.</em></p>
+                </article>
+                <article class="card attr-agi">
+                    <h3>Спритність (Agility)</h3>
+                    <p>Швидкість атаки та броня. Типові керрі, які розкриваються в пізній грі.</p>
+                    <p><em>Приклади: Juggernaut, Phantom Assassin, Anti-Mage.</em></p>
+                </article>
+                <article class="card attr-int">
+                    <h3>Інтелект (Intelligence)</h3>
+                    <p>Запас мани, контроль і магічна шкода. Поширені серед саппортів та мідерів.</p>
+                    <p><em>Приклади: Invoker, Crystal Maiden, Zeus.</em></p>
+                </article>
+                <article class="card attr-uni">
+                    <h3>Універсальні (Universal)</h3>
+                    <p>Отримують бонус до шкоди від усіх трьох атрибутів одночасно, що дає гнучкі збірки.</p>
+                    <p><em>Приклади: Windranger, Snapfire, Void Spirit.</em></p>
+                </article>
+            </div>
+        </section>
+
+        <section id="roles" class="content-section">
+            <h2>2. Ролі героїв у Dota 2</h2>
+            <p>
+                Окрім основних атрибутів, кожен герой має певне призначення в команді. Одні персонажі краще витримують шкоду, інші завдають великої кількості пошкоджень, а деякі спеціалізуються на контролі противників.
+            </p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Роль</th>
+                        <th>Призначення</th>
+                        <th>Приклади героїв</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Carry</td>
+                        <td>Набирає силу протягом матчу та завдає великої шкоди</td>
+                        <td>Juggernaut, Phantom Assassin</td>
+                    </tr>
+                    <tr>
+                        <td>Initiator</td>
+                        <td>Першим розпочинає командний бій</td>
+                        <td>Slardar, Tidehunter</td>
+                    </tr>
+                    <tr>
+                        <td>Support</td>
+                        <td>Допомагає союзникам і створює можливості для атак</td>
+                        <td>Crystal Maiden, Lion</td>
+                    </tr>
+                    <tr>
+                        <td>Disabler</td>
+                        <td>Позбавляє противників можливості рухатися або використовувати здібності</td>
+                        <td>Lion, Shadow Shaman</td>
+                    </tr>
+                    <tr>
+                        <td>Durable</td>
+                        <td>Має хорошу витривалість і здатний довго перебувати в бою</td>
+                        <td>Axe, Bristleback</td>
+                    </tr>
+                    <tr>
+                        <td>Nuker</td>
+                        <td>Завдає великої кількості шкоди за допомогою здібностей</td>
+                        <td>Lina, Zeus</td>
+                    </tr>
+                    <tr>
+                        <td>Pusher</td>
+                        <td>Ефективно знищує ворожі споруди</td>
+                        <td>Leshrac, Shadow Shaman</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p class="note-box">
+                Важливо розуміти, що один герой може виконувати відразу декілька ролей. Наприклад, Slardar є витривалим персонажем, здатним починати командні бої та контролювати противників.
+            </p>
+        </section>
+
+        <section id="slardar-intro" class="content-section">
+            <h2>3. Приклад героя - Slardar</h2>
+
+            <div class="hero-showcase">
+                <img src="img/slardar/slardar-banner.jpg" alt="Slardar - Slithereen Guard" class="hero-banner-img">
+                <div class="hero-summary">
+                    <p>
+                        <strong>Slardar (Slithereen Guard)</strong> - герой основного атрибута Сила (Strength), який спеціалізується на переслідуванні ворогів, оглушенні та зменшенні їхньої броні.
+                    </p>
+                    <p>
+                        Його найчастіше використовують на третій позиції (Offlane). Він добре підходить для початку командних боїв, оскільки може швидко наблизитися до противника та не дозволити йому втекти.
+                    </p>
+
+                    <div class="stats-grid">
+                        <div class="stat-box">
+                            <span class="stat-label">Основний атрибут</span>
+                            <strong>Strength</strong>
+                            <small>Сила</small>
+                        </div>
+                        <div class="stat-box">
+                            <span class="stat-label">Тип атаки</span>
+                            <strong>Melee</strong>
+                            <small>Ближній бій</small>
+                        </div>
+                        <div class="stat-box">
+                            <span class="stat-label">Основна позиція</span>
+                            <strong>Position 3</strong>
+                            <small>Offlane</small>
+                        </div>
+                        <div class="stat-box">
+                            <span class="stat-label">Основні ролі</span>
+                            <strong>Initiator / Disabler</strong>
+                            <small>Ініціатор і контролер</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <h3>Історія персонажа</h3>
+            <p>
+                Slardar є представником підводної раси Slithereen. Він охороняє затонулі міста та стародавні скарби від тих, хто намагається їх викрасти. Його завдання - вистежувати ворогів, переслідувати їх та не дозволяти втекти.
+            </p>
+            <p>
+                Ця історія добре відображає його ігрову роль: Slardar здатний знаходити противників, швидко наближатися до них та зупиняти їх потужними атаками.
+            </p>
+        </section>
+
+        <section id="slardar-skills" class="content-section">
+            <h2>4. Здібності Slardar</h2>
+            <p>
+                У Slardar є одна пасивна вроджена здібність та три звичайні навички й ультимейт. Кожна з них виконує окрему функцію, але разом вони утворюють ефектну комбінацію для полювання на противників.
+            </p>
+
+            <div class="skill-list">
+                <article class="skill-card">
+                    <img src="img/slardar/seaborn-sentinel.png" alt="Seaborn Sentinel">
+                    <div>
+                        <h3>1. Seaborn Sentinel - вроджена пасивна здібність</h3>
+                        <p>Slardar отримує додаткову швидкість пересування, відновлення здоров'я, броню та шкоду від атак, коли знаходиться у воді, калюжі або водяному сліді.</p>
+                        <p>Ця механіка цікава тим, що пов'язує здібності героя з навколишнім середовищем. Наприклад, використовуючи Slithereen Crush, Slardar створює калюжу, у якій отримує додаткові бонуси завдяки пасивній здібності.</p>
+                    </div>
+                </article>
+
+                <article class="skill-card">
+                    <img src="img/slardar/guardian-sprint.png" alt="Guardian Sprint">
+                    <div>
+                        <h3>2. Guardian Sprint (Q) - прискорення</h3>
+                        <p>Slardar різко збільшує швидкість пересування та може проходити крізь інших істот, не зіштовхуючись із ними. На початку дії здібності він також отримує значний захист від уповільнення.</p>
+                        <p>Ця навичка потрібна для переслідування ворогів, швидкого вступу в бій або відступу.</p>
+                        <p><strong>Приклад:</strong> противник намагається втекти з невеликим запасом здоров'я. Slardar активує Guardian Sprint, швидко наздоганяє його та переходить до атаки.</p>
+                    </div>
+                </article>
+
+                <article class="skill-card">
+                    <img src="img/slardar/slithereen-crush.png" alt="Slithereen Crush">
+                    <div>
+                        <h3>3. Slithereen Crush (W) - оглушення</h3>
+                        <p>Slardar б'є тризубом по землі, завдаючи шкоди всім ворогам навколо себе. Уражені противники отримують оглушення, після якого їхня швидкість руху та атаки зменшується.</p>
+                        <p>Це одна з найважливіших навичок героя, оскільки вона дозволяє контролювати декількох противників одночасно. Додаткова особливість: після використання здібності на землі залишається калюжа води, яка активує бонуси вродженої пасивної здібності Seaborn Sentinel.</p>
+                        <p><strong>Приклад:</strong> Slardar наближається до групи ворогів і використовує Slithereen Crush. Противники на короткий час втрачають можливість рухатися, а союзники отримують час для атаки.</p>
+                    </div>
+                </article>
+
+                <article class="skill-card">
+                    <img src="img/slardar/bash-of-the-deep.png" alt="Bash of the Deep">
+                    <div>
+                        <h3>4. Bash of the Deep (E) - пасивне оглушення</h3>
+                        <p>Після трьох звичайних атак наступна атака Slardar гарантовано оглушує ціль і завдає додаткової фізичної шкоди.</p>
+                        <p>Це приклад пасивної здібності, яка працює автоматично, без необхідності натискати кнопку. Важливо рахувати атаки: перша, друга, третя - підготовка, четверта - оглушення. Тому Slardar особливо небезпечний у тривалих сутичках, коли має можливість постійно атакувати одного противника.</p>
+                    </div>
+                </article>
+
+                <article class="skill-card">
+                    <img src="img/slardar/corrosive-haze.png" alt="Corrosive Haze">
+                    <div>
+                        <h3>5. Corrosive Haze (R) - ультимативна здібність</h3>
+                        <p>Slardar накладає на ворога спеціальний ефект, який зменшує його броню, відкриває місце перебування та дозволяє бачити навіть невидимих ворогів.</p>
+                        <p>Це одна з найкорисніших здібностей героя для командної гри: зменшення броні означає, що фізичні атаки союзників завдаватимуть цілі більше шкоди. Крім цього, позначений ворог залишає за собою водяний слід, який також може активувати пасивні бонуси Slardar.</p>
+                        <p><strong>Приклад:</strong> противник використовує невидимість, щоб утекти. Slardar застосовує Corrosive Haze, розкриває його місцезнаходження та дозволяє команді продовжити переслідування.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="slardar-combo" class="content-section">
+            <h2>5. Як працюють механіки Slardar разом?</h2>
+            <p>Найкраще розуміти здібності героя не окремо, а через приклад реальної бойової ситуації.</p>
+            <img src="img/slardar/combo-example.jpg" alt="Приклад бойової комбінації Slardar" class="hero-banner-img">
+            <p>Уявімо, що команда Slardar знаходить ворожого героя, який знаходиться окремо від своїх союзників. Бій може відбуватися так:</p>
+
+            <ol class="combo-steps">
+                <li><strong>Виявлення противника - Corrosive Haze (R):</strong> Slardar позначає ворога, зменшує його броню та відкриває місцезнаходження.</li>
+                <li><strong>Наближення - Guardian Sprint (Q):</strong> Герой активує прискорення та швидко скорочує дистанцію до противника.</li>
+                <li><strong>Контроль - Slithereen Crush (W):</strong> Slardar використовує оглушення, завдає шкоди та створює водяну калюжу.</li>
+                <li><strong>Звичайні атаки - Bash of the Deep (E):</strong> Герой продовжує бити противника. Після трьох підготовчих атак наступна спричиняє додаткове оглушення.</li>
+                <li><strong>Допомога союзників:</strong> Поки ворог не може нормально рухатися, команда завдає йому шкоди. Завдяки Corrosive Haze фізичні атаки стають ефективнішими.</li>
+            </ol>
+
+            <p>
+                Таким чином, одна комбінація демонструє відразу декілька важливих понять Dota 2: мобільність, дебафи, оглушення, фізичну шкоду, пасивні здібності та командну взаємодію.
+            </p>
+        </section>
+
+        <section id="slardar-items" class="content-section">
+            <h2>6. Які предмети підходять Slardar?</h2>
+            <p>
+                Оскільки Slardar є ініціатором і героєм ближнього бою, йому потрібні предмети, які дозволяють швидко починати битви, витримувати атаки та завдавати шкоди.
+            </p>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Предмет</th>
+                        <th>Для чого потрібен</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Blink Dagger</td>
+                        <td>Дозволяє несподівано наблизитися до ворога та почати бій</td>
+                    </tr>
+                    <tr>
+                        <td>Black King Bar</td>
+                        <td>Допомагає захиститися від багатьох ворожих здібностей</td>
+                    </tr>
+                    <tr>
+                        <td>Assault Cuirass</td>
+                        <td>Підвищує броню та швидкість атак, також посилює фізичний тиск команди</td>
+                    </tr>
+                    <tr>
+                        <td>Aghanim's Scepter</td>
+                        <td>Посилює водяні бонуси та можливості героя</td>
+                    </tr>
+                    <tr>
+                        <td>Phase Boots</td>
+                        <td>Допомагають пересуватися та завдавати більше фізичної шкоди</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <p class="note-box">
+                Предмети не мають єдиної обов'язкової послідовності покупки. Їх вибирають залежно від складу ворожої команди та ситуації в матчі.
+            </p>
+        </section>
+
+        <section id="slardar-pros-cons" class="content-section">
+            <h2>7. Переваги та недоліки героя</h2>
+            <div class="grid-cards">
+                <article class="card attr-agi">
+                    <h3>Переваги</h3>
+                    <ul>
+                        <li>Сильне оглушення.</li>
+                        <li>Швидке переслідування ворогів.</li>
+                        <li>Зменшення броні противників.</li>
+                        <li>Виявлення невидимих героїв.</li>
+                        <li>Хороша витривалість.</li>
+                    </ul>
+                </article>
+                <article class="card attr-str">
+                    <h3>Недоліки</h3>
+                    <ul>
+                        <li>Атакує лише зблизька.</li>
+                        <li>Потребує контакту з ворогом.</li>
+                        <li>Для ефективного оглушення потрібні атаки.</li>
+                        <li>Залежить від правильного початку бою.</li>
+                        <li>Може мати труднощі проти героїв із великою мобільністю.</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <section id="slardar-mechanics" class="content-section">
+            <h2>8. Які механіки можна вивчити на прикладі Slardar?</h2>
+            <p>Цей герой є хорошим прикладом для пояснення основних понять Dota 2.</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Механіка</th>
+                        <th>Приклад у Slardar</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Активна здібність</td>
+                        <td>Guardian Sprint</td>
+                    </tr>
+                    <tr>
+                        <td>Пасивна здібність</td>
+                        <td>Bash of the Deep</td>
+                    </tr>
+                    <tr>
+                        <td>Вроджена здібність</td>
+                        <td>Seaborn Sentinel</td>
+                    </tr>
+                    <tr>
+                        <td>Оглушення (Stun)</td>
+                        <td>Slithereen Crush</td>
+                    </tr>
+                    <tr>
+                        <td>Уповільнення (Slow)</td>
+                        <td>Slithereen Crush</td>
+                    </tr>
+                    <tr>
+                        <td>Дебаф (Debuff)</td>
+                        <td>Corrosive Haze</td>
+                    </tr>
+                    <tr>
+                        <td>Зменшення броні</td>
+                        <td>Corrosive Haze</td>
+                    </tr>
+                    <tr>
+                        <td>Виявлення невидимості</td>
+                        <td>Corrosive Haze</td>
+                    </tr>
+                    <tr>
+                        <td>Мобільність</td>
+                        <td>Guardian Sprint</td>
+                    </tr>
+                    <tr>
+                        <td>Ініціація</td>
+                        <td>Blink Dagger + Slithereen Crush</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p><a href="index.html" class="card-link">← На головну</a></p>
+        </div>
+    </footer>
+</body>
+</html>
